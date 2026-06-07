@@ -1,0 +1,6 @@
+# Mirrors pyproject.toml — prefer: pip install -e .
+# Python 3.10+
+
+ultralytics>=8.4.0
+opencv-python>=4.8.0
+PySide6>=6.7

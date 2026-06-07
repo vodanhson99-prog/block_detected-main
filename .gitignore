@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Project output
+runs/
+wandb/
+
+# Logs & debug
+*.log
+.cursor/
+
+# YOLO / Ultralytics caches
+*.cache
+
+# Model weights (large binaries — keep folder via .gitkeep)
+models/*.pt
+models/*.onnx
+models/*.engine
+!models/.gitkeep
